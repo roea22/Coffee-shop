@@ -1,0 +1,33 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-black text-neutral-100 font-sans;
+}
+
+.glass {
+  @apply bg-white/5 border border-white/10 backdrop-blur-glass shadow-[0_0_30px_rgba(0,0,0,0.35)];
+}
+
+.section-padding {
+  @apply px-6 sm:px-10 lg:px-20;
+}
+
+.heading {
+  @apply font-serif text-4xl sm:text-5xl lg:text-6xl;
+}
+
+.subheading {
+  @apply text-lg sm:text-xl text-neutral-300;
+}
